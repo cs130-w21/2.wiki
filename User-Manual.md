@@ -7,14 +7,29 @@ Pathways is a trip planning and documenting application for users who like to tr
 ![alt text](https://github.com/cs130-w21/2/blob/master/Screenshots/image%20gallery%20filled.png?raw=true)
 
 Upon opening the app, a currently logged in user will automatically be rerouted to the trips page while most users will see a login/register screen.  Username and password combinations can be registered for future use with the register button (passwords must be at least 6 characters long) and the user can log in with a registered pair by clicking submit.  
+![alt text](https://github.com/cs130-w21/2/blob/master/Screenshots/blank%20login.png?raw=true)
+![alt text](https://github.com/cs130-w21/2/blob/master/Screenshots/loginWithRegisterMsg.png?raw=true)
 
-The trips page will display a list of the user’s trips which can be searched through with the magnifying glass at the top of the page.  A new trip can be added by clicking the plus button in the bottom right.  Clicking the three dots in the top right of the page will provide an option to log out, which will bring the user back to the login/register page.  An example of this page with four existing trips is shown below.  
+The trips page will display a list of the user’s trips which can be searched through with the magnifying glass at the top of the page.  A new trip can be added by clicking the plus button in the bottom right.  
 
+![alt text](https://github.com/cs130-w21/2/blob/master/Screenshots/add%20trip%20filled.png?raw=true)
 
-Selecting a trip from the list will bring the user to the map view page.  Clicking on the red circle with a minus in the bottom right corner of the trip view will give the option to delete a trip.  Typing in the top bar of the trip view will bring up locations and clicking on these locations will add them as a stop (The first location selected will automatically become the starting location and the second will be the final destination).  The starting location will be marked with a green marker, the destination in red, and any locations added after will become stops along the route and denoted by a yellow marker.
+Clicking the three dots in the top right of the page will provide an option to log out, which will bring the user back to the login/register page.  An example of this page with four existing trips is shown below.  
 
+![alt text](https://github.com/cs130-w21/2/blob/master/Screenshots/logout.png?raw=true)
+![alt text](https://github.com/cs130-w21/2/blob/master/Screenshots/trip%20list%20filled.png?raw=true)
 
- Double clicking on the map will zoom in while holding command/control on keyboard and clicking on the screen will zoom out.  Clicking on a location will display its name and rating out of 5.  The map can be moved around by mouse wheel or clicking and dragging on the map.  Clicking on the carat in the upper right of the trip view will provide a drop down menu of buttons that will take the user to images, notes, and music respectively.  Clicking on and dragging up the bottom bar of the trip view will display the locations of the current trip.  Each location has a camera icon which will add an image to the stop, a file icon which will add a note to the stop, and a minus which will delete the stop.  
+Selecting a trip from the list will bring the user to the map view page.  Clicking on the red circle with a minus in the bottom right corner of the trip view will give the option to delete a trip.  
+
+![alt text](https://github.com/cs130-w21/2/blob/master/Screenshots/blank%20map%20view.png?raw=true)
+![alt text](https://github.com/cs130-w21/2/blob/master/Screenshots/delete%20trip.png?raw=true)
+
+Typing in the top bar of the trip view will bring up locations and clicking on these locations will add them as a stop (The first location selected will automatically become the starting location and the second will be the final destination).  The starting location will be marked with a green marker, the destination in red, and any locations added after will become stops along the route and denoted by a yellow marker.  Double clicking on the map will zoom in while holding command/control on keyboard and clicking on the screen will zoom out.  Clicking on a location will display its name and rating out of 5.
+
+![alt text](https://github.com/cs130-w21/2/blob/master/Screenshots/add%20stops%20basic.png?raw=true)
+![alt text](https://github.com/cs130-w21/2/blob/master/Screenshots/location%20with%20info.png?raw=true)
+
+The map can be moved around by mouse wheel or clicking and dragging on the map.  Clicking on the carat in the upper right of the trip view will provide a drop down menu of buttons that will take the user to images, notes, and music respectively.  Clicking on and dragging up the bottom bar of the trip view will display the locations of the current trip.  Each location has a camera icon which will add an image to the stop, a file icon which will add a note to the stop, and a minus which will delete the stop.  
 
 
 
