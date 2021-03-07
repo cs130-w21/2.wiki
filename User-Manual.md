@@ -2,10 +2,11 @@ Pathways is a trip planning and documenting application for users who like to tr
 
 
 <img src="https://github.com/cs130-w21/2/blob/master//Screenshots/trip%20list%20filled.png" width="200" height="400">
-![alt text](https://github.com/cs130-w21/2/blob/master/Screenshots/filling%20out%20route.png?raw=true)
-![alt text](https://github.com/cs130-w21/2/blob/master/Screenshots/filled%20note%20screen.png?raw=true)
-![alt text](https://github.com/cs130-w21/2/blob/master/Screenshots/spotify%20playlist.png?raw=true)
-![alt text](https://github.com/cs130-w21/2/blob/master/Screenshots/image%20gallery%20filled.png?raw=true)
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/filling%20out%20route.png" width="200" height="400">
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/filled%20note%20screen.png" width="200" height="400">
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/spotify%20playlist.png" width="200" height="400">
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/image%20gallery%20filled.png" width="200" height="400">
+
 
 Upon opening the app, a currently logged in user will automatically be rerouted to the trips page while most users will see a login/register screen.  Username and password combinations can be registered for future use with the register button (passwords must be at least 6 characters long) and the user can log in with a registered pair by clicking submit.
 
