@@ -10,9 +10,17 @@ Pathways is a trip planning and documenting application for users who like to tr
 <img src="https://github.com/cs130-w21/2/blob/master/Screenshots/image%20gallery%20filled.png" width="250" height="500">
 
 
+
+
+
+
 **INSTALL/DEPLOY PATHWAYS**
 
 If deploying the application is needed, creating a tag in the cs130-w21/2 repository will automatically build and deploy the app.  To install Pathways, navigate to tags, choose the latest version, and download the .apk file (drag it into the emulator if using a virtual machine).  To get full use of the Spotify functionality, the Spotify app will need to be downloaded on the device as well and to play full songs the account that is signed in with will need to have Spotify Premium. 
+
+
+
+
 
 
 **USING PATHWAYS**
