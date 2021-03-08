@@ -20,84 +20,84 @@ If deploying the application is needed, creating a tag in the cs130-w21/2 reposi
 **USING PATHWAYS**<br/>
 
 
-Upon opening the app, a currently logged in user will automatically be rerouted to the trips page while most users will see a login/register screen.  Username and password combinations can be registered for future use with the register button (passwords must be at least 6 characters long) and the user can log in with a registered pair by clicking submit.
+Upon opening the app, a currently logged in user will automatically be rerouted to the trips page while most users will see a login/register screen.  Username and password combinations can be registered for future use with the register button (passwords must be at least 6 characters long) and the user can log in with a registered pair by clicking submit.<br/>
 
 
 <img src="https://github.com/cs130-w21/2/blob/master/Screenshots/blank%20login.png" width="250" height="500">
-<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/loginWithRegisterMsg.png" width="250" height="500">  
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/loginWithRegisterMsg.png" width="250" height="500">  <br/>
 
 
-The trips page will display a list of the user’s trips which can be searched through with the magnifying glass at the top of the page.  A new trip can be added by clicking the plus button in the bottom right.  
+The trips page will display a list of the user’s trips which can be searched through with the magnifying glass at the top of the page.  A new trip can be added by clicking the plus button in the bottom right.  <br/>
 
 
-<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/add%20trip%20filled.png" width="250" height="500"> 
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/add%20trip%20filled.png" width="250" height="500"> <br/>
 
 
-Clicking the three dots in the top right of the page will provide an option to log out, which will bring the user back to the login/register page.  An example of this page with four existing trips is shown below.  
+Clicking the three dots in the top right of the page will provide an option to log out, which will bring the user back to the login/register page.  An example of this page with four existing trips is shown below.  <br/>
 
 
 <img src="https://github.com/cs130-w21/2/blob/master/Screenshots/logout.png" width="250" height="500">
-<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/trip%20list%20filled.png" width="250" height="500">
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/trip%20list%20filled.png" width="250" height="500"><br/>
 
 
-Selecting a trip from the list will bring the user to the map view page.  Clicking on the red circle with a minus in the bottom right corner of the trip view will give the option to delete a trip.  
+Selecting a trip from the list will bring the user to the map view page.  Clicking on the red circle with a minus in the bottom right corner of the trip view will give the option to delete a trip.  <br/>
 
 
 <img src="https://github.com/cs130-w21/2/blob/master/Screenshots/blank%20map%20view.png" width="250" height="500">
-<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/delete%20trip.png" width="250" height="500">
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/delete%20trip.png" width="250" height="500"><br/>
 
 
 Typing in the top bar of the trip view will bring up locations and clicking on these locations will add them as a stop (The first location selected will automatically become the starting location and the second will be the final destination).  The starting location will be marked with a green marker, the destination in red, and any locations added after will become stops along the route and denoted by a yellow marker.  Double clicking on the map will zoom in while holding command/control on keyboard and clicking on the screen will zoom out.  Clicking on a location will display its name and rating out of 5.
 
 
-<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/add%20stops%20basic.png" width="250" height="500">
-<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/location%20with%20info.png" width="250" height="500">
+<br/><img src="https://github.com/cs130-w21/2/blob/master/Screenshots/add%20stops%20basic.png" width="250" height="500">
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/location%20with%20info.png" width="250" height="500"><br/>
 
 
-The map can be moved around by mouse wheel or clicking and dragging on the map.  Clicking on the carat in the upper right of the trip view will provide a drop down menu of buttons that will take the user to images, notes, and music respectively.  Clicking on and dragging up the bottom bar of the trip view will display the locations of the current trip.  Each location has a camera icon which will add an image to the stop, a file icon which will add a note to the stop, and a minus which will delete the stop.  
+The map can be moved around by mouse wheel or clicking and dragging on the map.  Clicking on the carat in the upper right of the trip view will provide a drop down menu of buttons that will take the user to images, notes, and music respectively.  Clicking on and dragging up the bottom bar of the trip view will display the locations of the current trip.  Each location has a camera icon which will add an image to the stop, a file icon which will add a note to the stop, and a minus which will delete the stop.  <br/>
 
 
 <img src="https://github.com/cs130-w21/2/blob/master/Screenshots/filling%20out%20route.png" width="250" height="500">
-<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/route%20list.png" width="250" height="500">
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/route%20list.png" width="250" height="500"><br/>
 
 
-The first icon in the dropdown will take the user to the image gallery. Clicking the plus in the bottom right will open up the default android file picker for locally stored images where images can be added to the pathways image gallery.  Choosing downloads will allow the user to select from images on the device to add to the gallery.  
+The first icon in the dropdown will take the user to the image gallery. Clicking the plus in the bottom right will open up the default android file picker for locally stored images where images can be added to the pathways image gallery.  Choosing downloads will allow the user to select from images on the device to add to the gallery.  <br/>
 
 
 <img src="https://github.com/cs130-w21/2/blob/master/Screenshots/blank%20image%20gallery.png" width="250" height="500">
 <img src="https://github.com/cs130-w21/2/blob/master/Screenshots/android%20file%20adding.png" width="250" height="500">
-<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/image%20gallery%20filled.png" width="250" height="500">
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/image%20gallery%20filled.png" width="250" height="500"><br/>
 
 
-The second icon in the dropdown will take the user to the journal/notes page.  Clicking the plus in the bottom right will bring up a blank note that can be filled in and subsequently added with the create note button.  Notes will be displayed in the notes home screen.  
+The second icon in the dropdown will take the user to the journal/notes page.  Clicking the plus in the bottom right will bring up a blank note that can be filled in and subsequently added with the create note button.  Notes will be displayed in the notes home screen.  <br/>
 
 
 <img src="https://github.com/cs130-w21/2/blob/master/Screenshots/blank%20note.png" width="250" height="500">
-<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/note%20home%20page.png" width="250" height="500">
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/note%20home%20page.png" width="250" height="500"><br/>
 
 
-Clicking on a note in the notes home screen will bring up a fullscreen version of that note and the option to edit it (which includes an option to delete the note).  
+Clicking on a note in the notes home screen will bring up a fullscreen version of that note and the option to edit it (which includes an option to delete the note).  <br/>
 
 
 <img src="https://github.com/cs130-w21/2/blob/master/Screenshots/blown%20up%20note.png" width="250" height="500">
-<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/editing%20note.png" width="250" height="500">
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/editing%20note.png" width="250" height="500"><br/>
 
 
- A note or image that is added by location will also display their location on their respective homepage. 
+ A note or image that is added by location will also display their location on their respective homepage.<br/> 
 
 
-<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/note%20with%20location.png" width="250" height="500">
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/note%20with%20location.png" width="250" height="500"><br/>
 
 
-The final icon in the dropdown will take the user to the Spotify page.  Clicking on the spotify icon will bring the user to the spotify homepage which will require a spotify account login to continue.  
+The final icon in the dropdown will take the user to the Spotify page.  Clicking on the spotify icon will bring the user to the spotify homepage which will require a spotify account login to continue.  <br/>
 
 
 <img src="https://github.com/cs130-w21/2/blob/master/Screenshots/spotify%20sign%20in.png" width="250" height="500">
-<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/blank%20playlist.png" width="250" height="500">
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/blank%20playlist.png" width="250" height="500"><br/>
 
 
-The magnifying glass in the top right of the spotify playlist page will bring up a search bar.  Typing in this search bar will bring up relevant songs and clicking on these songs will add them to the user’s playlist.  Clicking the minus on the right of the song will remove it from the playlist.  The user can drag a song to a different place on the screen to reorder the playlist.  Clicking on a song will play it as long as Spotify is installed on the device and this will bring up controls to skip and pause the playing song.  
+The magnifying glass in the top right of the spotify playlist page will bring up a search bar.  Typing in this search bar will bring up relevant songs and clicking on these songs will add them to the user’s playlist.  Clicking the minus on the right of the song will remove it from the playlist.  The user can drag a song to a different place on the screen to reorder the playlist.  Clicking on a song will play it as long as Spotify is installed on the device and this will bring up controls to skip and pause the playing song.  <br/>
 
 
 <img src="https://github.com/cs130-w21/2/blob/master/Screenshots/search%20songs.png" width="250" height="500">
-<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/spotify%20playlist.png" width="250" height="500">
+<img src="https://github.com/cs130-w21/2/blob/master/Screenshots/spotify%20playlist.png" width="250" height="500"><br/>
