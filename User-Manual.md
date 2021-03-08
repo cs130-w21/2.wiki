@@ -1,4 +1,5 @@
 **OVERVIEW**
+
 Pathways is a trip planning and documenting application for users who like to travel.  The app allows users to add and delete trips with a starting location, destination, and any number of intermediate stops.  The user will be provided with basic information about the places they choose to add as well as options to document their trip and augment their experience with three main components.  Pathways image gallery will display images that can be added to either the trip or specific locations along the route.  The journaling page will display notes that the user can write about their trip, complete with a title, date, text body, and location (optional).  Pathways also provides a music page for music-loving users that will allow the user to interact with their Spotify app to add songs to a trip playlist and play them as long as Spotify is installed on the device. 
 
 
@@ -9,6 +10,7 @@ Pathways is a trip planning and documenting application for users who like to tr
 <img src="https://github.com/cs130-w21/2/blob/master/Screenshots/image%20gallery%20filled.png" width="250" height="500">
 
 **INSTALL/DEPLOY PATHWAYS**
+
 If deploying the application is needed, creating a tag in the cs130-w21/2 repository will automatically build and deploy the app.  To install Pathways, navigate to tags, choose the latest version, and download the .apk file (drag it into the emulator if using a virtual machine).  To get full use of the Spotify functionality, the Spotify app will need to be downloaded on the device as well and to play full songs the account that is signed in with will need to have Spotify Premium. 
 
 
